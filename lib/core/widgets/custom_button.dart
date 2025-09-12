@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:fruits_hub/core/utilis/app_text_styles.dart';
 import 'package:fruits_hub/core/utilis/constants.dart';
 
 class CustomButton extends StatelessWidget {
@@ -10,11 +11,7 @@ final String text;
     return SizedBox(
       height: 54,
       width: double.infinity,
-      child: TextButton(onPressed:onPressed ,child:Text(text,style: TextStyle(
-        color: Colors.white,
-        fontSize: 16,
-        fontWeight: FontWeight.bold
-      ),) ,
+      child: TextButton(onPressed:onPressed ,child:Text(text,style: TextStyles.bold16.copyWith(color: Colors.white)) ,
       style:  TextButton.styleFrom(
         backgroundColor: AppColors.primaryColor,
           shape: RoundedRectangleBorder(

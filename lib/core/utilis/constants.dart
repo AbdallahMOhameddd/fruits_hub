@@ -12,6 +12,9 @@ abstract class AppImages{
   static const String onBoarding2 = 'assets/images/pineapple.svg';
   static const String onBoardingBG1 = 'assets/images/bg_item1.svg';
   static const String onBoardingBG2 = 'assets/images/bg_item2.svg';
+  static const String googleIcon = 'assets/images/google.svg';
+  static const String appleIcon = 'assets/images/apple.svg';
+  static const String facebookIcon = 'assets/images/facebook.svg';
 
 
 }
